@@ -99,9 +99,7 @@ function numeral(slide, text, x, y) {
     x: M, y: 5.6, w: 9.5, h: 0.35,
     fontFace: BODYF, fontSize: 13, color: "8FA3BA", charSpacing: 1, margin: 0,
   });
-  s.addNotes(
-    "Open here. One sentence: my journey has gone from depending on myself, to building through other people, to figuring out who I am when there's nothing I have to prove. I think about it in five chapters."
-  );
+  s.addNotes("[0:00\u20130:45 \u00b7 Opening]\n\nTONE FOR THE WHOLE TALK: quiet, specific, unhurried. This is not a highlight reel and not a confession \u2014 it is a person telling the truth about what he learned. Let facts do the emotional work; never tell the room how to feel. Short sentences. Long pauses where it matters. No triumph in the wins, no self-pity in the losses.\n\nSAY (roughly): \"If I had to describe my leadership journey in one sentence, I'd say it has been a journey from learning how to depend on myself \u2014 to learning how to build through other people \u2014 and now to learning who I am when there is nothing I have to prove.\"\n\nThen stop. Let that sit for two full seconds before clicking.\n\nDELIVERY: Say the sentence slower than feels natural. Don't introduce yourself with credentials \u2014 the story will earn them. If you want a name/section line, this is where to say it, in one breath, then move on.\n\nTIMING: 10\u201312 minutes total. If you only have 6, cut slides 8 and 10 and shorten Chapter Three.");
 }
 
 // ============================================================
@@ -153,9 +151,7 @@ function numeral(slide, text, x, y) {
     ],
     { x: M, y: 5.6, w: CONTENT_W, h: 0.5, fontFace: BODYF, fontSize: 16, margin: 0, valign: "middle" }
   );
-  s.addNotes(
-    "Give the audience the map before the story. Five chapters, and one line that connects them: self-reliance, then building through others, then identity without the title."
-  );
+  s.addNotes("[0:45\u20131:30 \u00b7 The map]\n\nWHY THIS SLIDE: 170 people from very different starting points need the shape before the detail. Giving them the map buys you their patience for the hard middle.\n\nSAY: \"I think about my life in five chapters. Two of them I chose. Three of them chose me.\"\n\nThen walk the row quickly \u2014 five to eight seconds each, no more. Do not tell the stories yet; you're only planting flags. The line at the bottom is the whole talk in nine words: depend on myself \u2192 build through other people \u2192 know who I am without the role.\n\nDELIVERY: This is the one moment to be brisk. Everything after it slows down.\n\nTRANSITION: \"Chapter one starts at an airport.\"\n");
 }
 
 // ============================================================
@@ -199,9 +195,7 @@ function numeral(slide, text, x, y) {
     fontFace: HEAD, fontSize: 20, italic: true, color: INK, margin: 0, valign: "middle",
   });
   dots(s, 1, false);
-  s.addNotes(
-    "Set the scene briefly. Seventeen, a scholarship, and a very simple theory of the world: performance is the whole formula. It held for two years."
-  );
+  s.addNotes("[1:30\u20132:30 \u00b7 Chapter One \u2014 Leaving Home]\n\nSAY: \"I was born in India. I came to the United States at seventeen, on a scholarship.\"\n\nBEATS:\n1. Seventeen is the number to lean on. \"At seventeen, you don't understand the magnitude of a decision like that.\" Name what you were leaving \u2014 family, country, everything familiar \u2014 and then admit the honest part: you weren't frightened, you were excited.\n2. The theory of the world you arrived with: work hard, perform well, things work out. Say it as if you still believed it.\n3. Two years of evidence: 4.0 GPA. \"I thought my job was simply to keep performing.\"\n\nDELIVERY: Warm, slightly amused at your younger self \u2014 but never mocking him. The audience should like this kid, because in four slides something is going to happen to him. Many people in that room arrived somewhere at seventeen or eighteen with the same formula; you are describing them too.\n\nTRANSITION (say it flat, no drama): \"Then, when I was nineteen, the scholarship funding stopped.\"\n");
 }
 
 // ============================================================
@@ -252,9 +246,7 @@ function numeral(slide, text, x, y) {
     fontFace: HEAD, fontSize: 22, italic: true, color: COPPER_LT, margin: 0, valign: "middle",
   });
   dots(s, 2, true);
-  s.addNotes(
-    "This is the hinge of the story. Slow down. I had done everything the formula asked, and the system still said no. Then: California, a family friend, consulting work in Colorado, paying the university back, finishing my degree across years and transferred credits. The lesson: sometimes the expected path simply disappears, and you find another one."
-  );
+  s.addNotes("[2:30\u20134:30 \u00b7 Chapter Two \u2014 When the System Said No \u00b7 THE CORE OF THE TALK]\n\nSlow all the way down. This is the two minutes people will remember. Resist any urge to make it dramatic \u2014 the facts are already dramatic; your job is to stay level.\n\nBEATS:\n1. The bills went unpaid. For weeks I tried to reach the scholarship agency. Eventually the housing director came to my dorm room and told me I had one week to leave.\n2. The meeting with the dean. \"I explained that I had done everything I was supposed to do. I was performing. The agency had failed to pay. I asked for one more semester.\" Pause. \"The answer was no.\" Pause again \u2014 count to two.\n3. The quote at the bottom: \"I remember being told that, at the end of the day, the school was a business.\" Say it without editorial. Let the room supply its own reaction.\n4. Relatives, friends, bank after bank. Everyone said no.\n5. The call I did not make \u2014 my parents in India. \"I knew they couldn't solve it, and I didn't want to hand them a crisis they were powerless to fix.\" This is the most human line in the talk. Don't rush it, and don't explain it.\n6. Then the recovery, briskly: a family friend's place in California, work with a small consulting company in Colorado, paying the university back, courses wherever I could, credits transferred. It took years to finish.\n\nLAND IT: \"What I learned at nineteen is that sometimes the expected path simply disappears. And when it does, you find another one.\" Then, honestly: \"That gave me resilience. It also gave me an instinct that has been both a strength and a weakness ever since \u2014 when things get hard, I solve it myself.\"\n\nDELIVERY: No wobble in the voice, no apology. If you feel the room go quiet, let it stay quiet.\n\nTRANSITION: \"For a long time, that instinct worked extremely well.\"\n");
 }
 
 // ============================================================
@@ -315,9 +307,7 @@ function numeral(slide, text, x, y) {
     fontFace: HEAD, fontSize: 19, italic: true, color: INK, margin: 0, valign: "middle", lineSpacing: 24,
   });
   dots(s, 3, false);
-  s.addNotes(
-    "The outage map is obvious today. In that room it sounded ridiculous — somebody asked, almost incredulously, is this for real, how come no one else is doing this. Then smartphones arrived, consumer expectations changed, and suddenly every utility wanted exactly what we had been building. The blind spot: sometimes I see the destination so clearly that I underestimate how hard it is for everyone else to see it."
-  );
+  s.addNotes("[4:30\u20136:00 \u00b7 Chapter Three \u2014 Building What I Could See]\n\nChange of energy here \u2014 this chapter should feel lighter and faster. You are allowed to enjoy it.\n\nSAY: \"I built a career at GE, and later started my own company, iFactor. And I discovered something about myself that has been true ever since: I love seeing what might be possible before it's obvious.\"\n\nBEATS:\n1. The mundane problem: when the power goes out, customers know nothing. The utility has the data \u2014 it's trapped in operational systems.\n2. The naive question: \"Why can't we just show customers where the outages are?\"\n3. The chips on the left are the punchline \u2014 say them as a list and let the room laugh: no Google Maps, no smartphones, and we built an early prototype on Microsoft CarPoint. On a CD-ROM.\n4. The demo: an executive asked, almost incredulously, \"Is this for real? How come no one else is doing this?\" And we did not win the sale. Later, another executive told us publishing outages would be showing the utility's dirty laundry to the world.\n5. We kept building the data infrastructure anyway. Then smartphones arrived, expectations changed, and suddenly every utility wanted exactly what we had been building.\n\nLAND IT: \"I'm comfortable building for a future that hasn't arrived yet.\" Then the cost, immediately: \"But sometimes I see the destination so clearly that I underestimate how hard it is for everyone else to see it.\"\n\nDELIVERY: Self-aware, not boastful. The blind spot line is what keeps this slide from being a brag \u2014 do not cut it.\n\nTRANSITION: \"The next chapter is where that started to matter.\"\n");
 }
 
 // ============================================================
@@ -393,9 +383,7 @@ function numeral(slide, text, x, y) {
     { x: M, y: 5.95, w: 10.0, h: 0.75, fontFace: HEAD, fontSize: 17, italic: true, color: COPPER, margin: 0, lineSpacing: 22 }
   );
   dots(s, 4, false);
-  s.addNotes(
-    "This is the chapter I would most want them to take away. For someone whose first great lesson was self-reliance, learning that the job is to make other people able to build was the real evolution."
-  );
+  s.addNotes("[6:00\u20137:30 \u00b7 Chapter Four \u2014 Building People]\n\nThis is the leadership content of the talk. If a classmate remembers one idea, make it this one.\n\nSAY: \"Hearst acquired iFactor, and that took me into the next decade of my life at KUBRA. When I became CTO, we faced a massive technology transformation.\"\n\nBEATS:\n1. The setup: talented engineers who had spent twenty years building the systems that made the company successful \u2014 and those systems were aging. We needed to move from fragmented on-premise applications to a modern cloud and SaaS platform.\n2. The confession (left card): \"Earlier in my career, I would have attacked that as a technology problem.\"\n3. The discovery (right card): the real challenge was human. \"The engineers resisting weren't incapable. They were proud. They had built something that mattered. Asking them to abandon it could sound like telling them that twenty years of their professional lives had been a mistake.\"\n4. The move \u2014 say this line slowly, it is the hinge: \"So instead of telling them they were wrong, I told them they had been right.\" They built the right technology for the previous era; that's why the company succeeded. And the world was changing again.\n5. What we actually did: paired deep industry knowledge with people who brought cloud and SaaS experience; gave people the chance to learn instead of treating them as legacy to remove.\n6. The number: 50 to more than 250 \u2014 and say the part the number hides: we grew it without throwing away the people who got us there.\n\nLAND IT: \"Leadership is not being the person with the smartest answer. It's creating enough trust, clarity and shared purpose that other people can build something with you.\" Then connect back: \"For someone whose first great lesson in life was self-reliance, that was a real evolution.\"\n\nDELIVERY: This is where you sound like a leader rather than a survivor. Steady, generous, credit outward.\n");
 }
 
 // ============================================================
@@ -441,9 +429,7 @@ function numeral(slide, text, x, y) {
     { x: M, y: 5.65, w: 11.0, h: 0.8, fontFace: HEAD, fontSize: 19, italic: true, color: COPPER_LT, margin: 0, lineSpacing: 24 }
   );
   dots(s, 5, true);
-  s.addNotes(
-    "Be honest here rather than tidy. The surprise was not unemployment — it was how much of who I thought I was had been borrowed from the organization needing me."
-  );
+  s.addNotes("[7:30\u20139:00 \u00b7 Chapter Five \u2014 The Other Side of the Finish Line]\n\nDrop the energy again. Deliver this one plainly \u2014 the room will do the rest.\n\nBEATS:\n1. \"In 2026, KUBRA was sold to REPAY. I played an important role in getting the transaction done. It was the second major exit of my career, and something I was genuinely proud of.\"\n2. \"On June 1, the deal closed.\" Pause. \"And that same day, I learned my role was being eliminated. REPAY had its own technology leadership.\"\n3. The honest part \u2014 the reason this chapter is in the talk: \"What surprised me wasn't losing the job. It was discovering how much of my identity had become attached to being needed. For years, I was the person people called when something had to be built, fixed, transformed or decided. And suddenly, nobody needed me to do that.\"\n4. \"My first instinct was the instinct I built at nineteen: move. Find another path. Solve the problem.\" Pause. \"This time, I'm trying to do something different. I'm trying to pause.\"\n\nDELIVERY: No bitterness \u2014 not a word about fairness. Matter-of-fact reporting of an unexpected internal discovery. If you can say this without protecting yourself, the room will trust everything else you said.\n\nTRANSITION: \"Looking back, every strength I built came with a cost.\"\n");
 }
 
 // ============================================================
@@ -504,9 +490,7 @@ function numeral(slide, text, x, y) {
       });
     }
   });
-  s.addNotes(
-    "Keep this short and unsentimental — three strengths, three costs. This is the self-awareness the class is really listening for."
-  );
+  s.addNotes("[9:00\u20139:40 \u00b7 Every strength cast a shadow]\n\nFast slide, said as a list. Do not elaborate \u2014 the audience has already lived the stories, so each pair should land in one breath.\n\nSAY: \"Self-reliance got me through nineteen. It also means my instinct, when things get hard, is to carry it alone rather than ask.\nSeeing early built two companies. It also means I underestimate how hard it is for everyone else to see it.\nBeing the person people call gave me a career. It also meant I borrowed my identity from the role.\"\n\nDELIVERY: This is the credibility slide \u2014 you're doing on stage what you'd ask of anyone you lead. Say it without hedging, then stop. Silence here is more effective than a summary.");
 }
 
 // ============================================================
@@ -548,7 +532,7 @@ function numeral(slide, text, x, y) {
       fontFace: HEAD, fontSize: 22, bold: true, color: WHITE, margin: 0, valign: "middle",
     });
   });
-  s.addNotes("Four beats, said plainly. This is the spine of the whole talk if I only had thirty seconds.");
+  s.addNotes("[9:40\u201310:10 \u00b7 What each chapter taught me]\n\nThe compression slide. Four beats, one breath each, small pause between them.\n\nSAY: \"At nineteen, uncertainty taught me how to move. Entrepreneurship taught me how to see. KUBRA taught me how to bring people with me. And this transition is teaching me that leadership may also require knowing when not to move.\"\n\nDELIVERY: Cadence matters more than content here \u2014 it's a rhythm the room can carry out of the classroom. Practice it until it's four clean beats, not a paragraph. If you are running long, this is the slide to say from memory while advancing straight through slide 10.");
 }
 
 // ============================================================
@@ -601,7 +585,7 @@ function numeral(slide, text, x, y) {
       }
     );
   });
-  s.addNotes("Then and now, side by side. The change is not that ambition went away — it is what the ambition is attached to.");
+  s.addNotes("[10:10\u201310:40 \u00b7 Success, then and now]\n\nSAY: \"I came to America believing success meant proving I could make it on my own.\"\n\nPoint at the left panel, briefly \u2014 that was the whole theory: the title, the outcome, the proof.\n\nThen: \"Today I think about it differently. It's still about building things that matter. But it's also about building people \u2014 creating organizations that can succeed without me \u2014 and choosing what comes next not because I need another title to tell me who I am, but because the work itself reflects who I have become.\"\n\nDELIVERY: Say the right-hand panel to the room, not to the slide. Slight warmth is fine here; this is the closest the talk comes to a thesis. Then get out of the way \u2014 the last slide is the point.");
 }
 
 // ============================================================
@@ -632,9 +616,7 @@ function numeral(slide, text, x, y) {
       line: { color: i === 4 ? COPPER : INK_SOFT, width: 1 },
     });
   }
-  s.addNotes(
-    "Close on the open question rather than a tidy answer, and hand the room back to the class. With 170 people from very different starting points, the invitation to respond is the point."
-  );
+  s.addNotes("[10:40\u201311:00 \u00b7 The close, then Q&A]\n\nLet the question sit on screen for a beat before you say anything.\n\nSAY: \"For the first time in my professional life, I can ask a question without attaching a financial requirement, a corporate title, or somebody else's expectations to the answer: what do I actually want the next chapter of my life to be about?\"\n\nPause. \"I don't know the complete answer yet. And perhaps that's the most important part of my leadership journey today.\"\n\nThen hand it over: \"That's the chapter I'm beginning now \u2014 and I'd rather hear your questions than my own conclusions.\"\n\nDELIVERY: Do not resolve it. The temptation will be to add a hopeful sentence so the room feels comfortable; resist it. Ending on an open question in a room of 170 people who are all mid-transition themselves is the strongest possible finish.\n\nIF ASKED \"so what will you do next?\" \u2014 the honest answer is the good one: \"I'm deliberately not answering that yet, and that's new for me.\"\n");
 }
 
 pres.writeFile({ fileName: "My_Leadership_Journey.pptx" }).then((f) => console.log("wrote", f));
